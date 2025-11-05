@@ -1,0 +1,24 @@
+.bar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn, .active {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid #d0d7de;
+  background: transparent;
+}
+
+.active {
+  background: #e8eaff;
+  border-color: #646cff;
+}
+
+.count {
+  margin-left: 6px;
+  color: #6b7280;
+}
+
+
